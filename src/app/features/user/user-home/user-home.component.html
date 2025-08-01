@@ -1,0 +1,29 @@
+<app-header></app-header>
+<div class="container">
+    <h1>User Dashboard</h1>
+    <div  #dashboardWrapper class="dashboard-wrapper">
+        <div class="charts">
+        <div class="row ">
+            <div class="col-4">
+                <div class="total-events">
+                    <app-total-event-chart></app-total-event-chart>
+                </div>
+            </div>
+            <div class="col-4">
+                <div class="your-events">
+                    <app-user-event-chart></app-user-event-chart>
+                </div>
+            </div>
+            <div class="col-4">
+                <div class="attendence-summary">
+                    <app-attendence-chart></app-attendence-chart>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div class="default-table">
+        <app-table></app-table>
+    </div>
+</div>
+<app-footer></app-footer>

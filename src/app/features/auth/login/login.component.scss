@@ -1,0 +1,95 @@
+
+.container {
+  margin-top: 100px;
+  padding: 0 50px;
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+
+    .col-6 {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+
+      h1 {
+        font-size: 2.5rem;
+        font-family: 'Press Start 2P', system-ui;
+        color: #4b0082;
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeSlideUp 1s ease forwards;
+        text-align: center;
+      }
+
+      img {
+        height: 400px;
+        width: 400px;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: center;
+        display: block;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        transform: scale(0.8);
+        opacity: 0;
+        margin-top: 50px;
+        animation: zoomIn 1s ease 0.3s forwards;
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 50px;
+        width: 350px;
+
+        input,
+        button {
+          padding: 12px;
+          border: 1px solid #ccc;
+          border-radius: 6px;
+          font-size: 1rem;
+        }
+
+        button {
+          background-color: blueviolet;
+          color: white;
+          border: none;
+          cursor: pointer;
+          transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+          background-color: indigo;
+        }
+        .radio-buttons{
+            display: flex;
+            gap: 30px;
+        }
+        .error {
+            color: red;
+            font-size: 0.9rem;
+        }
+      }
+    }
+  }
+}
+
+/* Animations */
+@keyframes zoomIn {
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeSlideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,20 @@
+h1 {
+        font-size: 1.7rem;
+        text-align: center;
+        font-family: 'Press Start 2P', system-ui;
+        color: #4b0082;
+        margin-top: 40px;
+      }
+
+.charts{
+  margin-top: 60px;
+  .col-4{   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+    background-color: #fff;
+    padding: 16px;
+    
+  }
+}     

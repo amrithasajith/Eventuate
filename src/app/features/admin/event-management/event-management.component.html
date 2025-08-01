@@ -1,0 +1,115 @@
+<app-header></app-header>
+<div class="container">
+<h1>Create new events or update existing ones from this section.</h1>
+<div>
+    <div class="row">
+        <div class="col-8">
+            <h2>Post a new event!</h2>
+            <form [formGroup]="eventForm" >
+                <div class="inputs">
+                <p>please provide the event id as {{latestId+1}} !</p>
+                <input
+                type="number"
+                class="form-input"
+                placeholder=" Enter event id "
+                id="id"
+                formControlName="id"
+                >  
+            
+                <input
+                type="text"
+                class="form-input"
+                placeholder=" Event Title "
+                name="name"
+                formControlName="title"
+                >
+                <input
+                type="text"
+                class="form-input"
+                placeholder=" Event Type "
+                name="name"
+                formControlName="type"
+                >
+                <input
+                type="date"
+                class="form-input"
+                placeholder=" Due Date "
+                name="name"
+                formControlName="dueDate"
+                >
+                <!-- <input
+                type="text"
+                class="form-input"
+                placeholder=" Assign to a user "
+                name="name"
+                formControlName="name"
+                > -->
+
+                </div>
+                <div class="form-row2">
+                <button (click)="postEvent()">Post!</button>
+                <!-- <div class="search-bar">
+                    <input type="search" placeholder="Search for a user " name="search" >
+                    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>  -->
+                <!-- <nav class="navbar bg-body-tertiary">
+                <div class="container-fluid">
+                    <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+                </nav> -->
+                </div>
+            </form>
+        </div>
+        <div class="col-4">
+            <app-total-event-chart [enableFiltering]="false"></app-total-event-chart>
+        </div>
+    </div>
+    <div class="all-events">
+            <h1>All Events</h1>
+            <div class="each-event-card">
+                <!-- @for(event of eventDetails; track event.id){
+                   <div class="card" style="width: 18rem;">
+                    <div class="card-body">
+                        <h5 class="card-title">{{event.title}}</h5>
+                        <h6 class="card-subtitle mb-2 text-body-secondary">{{event.type}}</h6>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <p>{{event.dueDate}}</p>
+                        <a  class="card-link">Edit event</a>
+                        <a  class="card-link" (click)="deleteEvent(event.id)">Delete </a>
+                    </div>
+                </div> 
+                } -->
+                @for(event of eventDetails; track event.id) {
+  <div class="card" style="width: 18rem;">
+    <div class="card-body">
+      @if(editingEventId === event.id) {
+        <!-- Editable fields -->
+        <input type="text" [(ngModel)]="event.title" class="form-control mb-2" />
+        <input type="text" [(ngModel)]="event.type" class="form-control mb-2" />
+        <input type="date" [(ngModel)]="event.dueDate" class="form-control mb-2" />
+
+        <button class="card-btn" (click)="updateEvent(event)">Save</button>
+        <button class="card-btn" (click)="cancelEdit()">Cancel</button>
+      } @else {
+        <!-- Normal read-only view -->
+        <h5 class="card-title">{{event.title}}</h5>
+        <h6 class="card-subtitle mb-2 text-body-secondary">{{event.type}}</h6>
+        <p class="card-text">{{event.dueDate}}</p>
+
+        <a class="card-link" (click)="enableEdit(event.id)">Edit</a>
+        <a class="card-link" (click)="deleteEvent(event.id)">Delete</a>
+      }
+    </div>
+  </div>
+}
+
+            </div>
+        </div>
+</div>
+
+</div>
+<app-footer></app-footer>
+

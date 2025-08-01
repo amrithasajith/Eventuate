@@ -1,0 +1,188 @@
+h1 {
+        font-size: 1.7rem;
+        text-align: center;
+        font-family: 'Press Start 2P', system-ui;
+        color: #6e3dc1;
+        color: linear-gradient(90deg, #5f29ff, #9151ff);
+        margin-top: 40px;
+        margin-bottom: 40px;
+      }
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #555;
+  text-align: center;
+  margin-bottom: 20px;
+  padding: 10px;
+  border-bottom: 2px solid #b3cde3;
+  background: linear-gradient(to right, #e0f7fa, #f1f8e9);
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+// .each-event-card{
+//     display: flex;
+//     gap: 20px;
+//     flex-wrap: wrap;
+
+// }
+.each-event-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background-color: #f9f9ff;
+  box-shadow: 0 4px 10px rgba(106, 90, 205, 0.1);
+}
+
+.card {
+  width: 280px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(106, 90, 205, 0.2);
+  background: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid transparent;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(106, 90, 205, 0.3);
+    border-color: #6a5acd;
+  }
+
+  .card-body {
+    padding: 1.2rem;
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 0.5rem;
+    }
+
+    .card-subtitle {
+      font-size: 0.9rem;
+      color: #6a5acd;
+      margin-bottom: 0.8rem;
+    }
+
+    .card-text {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 1rem;
+    }
+
+    .card-link {
+      font-size: 0.9rem;
+      color: #6a5acd;
+      text-decoration: underline;
+      margin-right: 1rem;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: #483d8b;
+      }
+    }
+  }
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin-left: 20px;
+    margin-top: 40px;
+    gap: 20px;
+    input{
+        height: 50px;
+        border-radius: 16px;
+    }
+}
+form{
+    display: flex;
+    gap: 50px;
+    p{
+        margin: 0;
+        color: red;
+    }
+}
+button {
+    width: 200px;
+    height: 200px;
+    margin-top: 100px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(145deg,#4b0082, #6a5acd ); //#6a5acd, #836fff
+    color: white;
+    font-size: 1.7rem;
+    font-weight: 500;
+    text-align: center;
+    font-family: 'Press Start 2P', system-ui;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+    &:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    &.active {
+      background: linear-gradient(145deg, #6a5acd, #836fff);
+      font-weight: 700;
+      box-shadow: 0 0 10px #b9aaff;
+    }
+
+    &:disabled {
+      background-color: #ccc;
+      color: #888;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+  }
+  .search-bar{
+    height:auto;
+    display: flex;
+    gap: 20px;
+    button{
+        width: auto;
+    }
+    input{
+        margin-top: 50px;
+    }
+  }
+  
+  .card-btn {
+  flex: 1;
+  height: 38px;
+  margin: 0 6px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Save / Edit */
+.card-btn.save {
+  background-color: #6a5acd;
+  color: #fff;
+}
+
+.card-btn.save:hover {
+  background-color: #5941c5;
+  transform: scale(1.03);
+}
+
+/* Cancel / Delete */
+.card-btn.cancel {
+  background-color: #f44336;
+  color: #fff;
+}
+
+.card-btn.cancel:hover {
+  background-color: #d32f2f;
+  transform: scale(1.03);
+}

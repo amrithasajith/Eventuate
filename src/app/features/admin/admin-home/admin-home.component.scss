@@ -1,0 +1,43 @@
+h1 {
+        font-size: 1.7rem;
+        font-family: 'Press Start 2P', system-ui;
+        color: #4b0082;
+        margin-top: 40px;
+        text-align: center;
+      }
+
+.charts{
+  margin-top: 60px;
+}
+button {
+    width: 300px;
+    height: 50px;
+    margin-left: 1000px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(145deg,#4b0082, #6a5acd ); //#6a5acd, #836fff
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+    &:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    &.active {
+      background: linear-gradient(145deg, #6a5acd, #836fff);
+      font-weight: 700;
+      box-shadow: 0 0 10px #b9aaff;
+    }
+
+    &:disabled {
+      background-color: #ccc;
+      color: #888;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+  }

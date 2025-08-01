@@ -1,0 +1,36 @@
+<button class="btn-csv" (click)="downloadCSV()">Download Table <i class="fa-solid fa-file-csv"></i></button>
+<div id="report-section">
+    <table class="event-table">
+    <thead>
+        <th>User Name</th>
+        <th>Event Name</th>
+        <th>Status</th>
+        <th>final status</th>
+    </thead>
+    <tbody>
+        
+            @for(item of paginatedData ;track item.userName ){
+                <tr>
+            <td>{{item.userName}}</td>
+            <td>{{item.eventName}} </td>
+            <td>{{item.userStatus}}</td>
+            <td>{{item.finalStatus}}</td>
+            </tr>
+            }
+            
+       
+    </tbody>
+</table>
+<!-- Pagination Controls -->
+ <div class="pagination-controls" #paginationWrapper>
+<div class="pagination-controls">
+  <button (click)="previousPage()" [disabled]="currentPage === 1">Previous</button>
+
+  @for (page of [].constructor(totalPages); track page; let i = $index) {
+    <button (click)="goToPage(i + 1)" [class.active]="currentPage === i + 1">{{ i + 1 }}</button>
+  }
+
+  <button (click)="nextPage()" [disabled]="currentPage === totalPages">Next</button>
+</div>
+</div>
+</div>

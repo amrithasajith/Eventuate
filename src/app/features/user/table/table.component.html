@@ -1,0 +1,71 @@
+<table class="event-table">
+  <thead>
+    <tr>
+      <th>Event Name</th>
+      <th>Type</th>
+      <th>Status</th>
+      <!-- <th>Date</th> -->
+      <th>Actions</th>
+      <th>Final Status</th>
+      
+    </tr>
+  </thead>
+  <tbody>
+    @for(event of filteredEventList; track event.title ;let i = $index){
+        <tr>
+            <td>{{event.title}}</td>
+            <td>{{event.type}}</td>
+            <td>{{ event.status ||'-'}}</td>
+            <td class="d-flex gap-2">
+                <!-- View Button -->
+                <button class="btn btn-primary btn-sm" (click)="openModal(event)"><i class="fas fa-eye"></i> View</button>
+                 
+                <!-- Register Button -->
+                 @if(event.status !== 'registered' ){
+                  <button class="btn btn-success btn-sm" (click)="registerForEvent(event)"><i class="fa-solid fa-chart-bar" ></i> Register</button>
+                 }
+                
+
+                <!-- Dropdown for Status Update -->
+                <div class="btn-group dropend" >
+                  <button type="button" class="btn btn-warning btn-sm dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="fa-solid fa-hourglass"></i> Update Status
+                  </button>
+                  <ul class="dropdown-menu">
+                    @if(!event.finalStatus){
+                      <li ><a class="dropdown-item" (click)="markEventAsAttended(event)">
+                        <i class="fa-solid fa-check"></i> Mark as Attended
+                      </a></li>
+                      <li ><a class="dropdown-item" (click)="markEventAsCompleted(event)">
+                        <i class="fa-solid fa-clipboard-list"></i> Mark as Completed
+                      </a></li>
+                    }@else if(event.finalStatus === 'attended'){
+                      <li><a class="dropdown-item" (click)="markEventAsCompleted(event)">
+                        <i class="fa-solid fa-clipboard-list"></i> Mark as Completed
+                      </a></li>
+                    }@else if (event.finalStatus === 'completed') {
+                      <li>Event Completed  ✅</li>
+                    }
+                  </ul>
+                </div>
+            </td>
+            <td>{{event.finalStatus || '-'}}</td>
+
+        </tr>
+    }
+  </tbody>
+</table>
+<!-- Modal -->
+ @if(selectedEvent){
+  <div class="modal-backdrop" >
+  <div class="modal-box">
+    <h5>{{ selectedEvent.title }}</h5>
+    <p><strong>Type:</strong> {{ selectedEvent.type }}</p>
+    <p><strong>Status:</strong> {{ selectedEvent.status || 'you are not assigned for this event' }}</p>
+    <p><strong>Due Date :</strong>{{selectedEvent.dueDate}}</p>
+    <!-- Add more fields if needed -->
+    <button class="btn btn-secondary btn-sm" (click)="closeModal()">Close</button>
+  </div>
+</div>
+ }
+

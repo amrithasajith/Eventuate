@@ -1,0 +1,665 @@
+{
+  "logins": [
+    {
+      "id": "306a",
+      "name": "amritha",
+      "email": "amritha@gmail.com",
+      "password": "supermanN",
+      "role": "user"
+    },
+    {
+      "id": "6e7d",
+      "name": "sajith",
+      "email": "sajith@gmail.com",
+      "password": "supersajith",
+      "role": "admin"
+    },
+    {
+      "id": "a252",
+      "name": "bruce ",
+      "email": "bruce@gmail.com",
+      "password": "brucelyyy",
+      "role": "user"
+    },
+    {
+      "id": "6c05",
+      "name": "brad",
+      "email": "brad@gmail.com",
+      "password": "Bradleyyy",
+      "role": "admin"
+    },
+    {
+      "id": "8313",
+      "name": "sabith",
+      "email": "sabith@gmail.com",
+      "password": "sabuuuuuu1",
+      "role": "user"
+    },
+    {
+      "id": "2d05",
+      "name": "sabith",
+      "email": "sabith@gmail.com",
+      "password": "sabuuuuuu",
+      "role": "user"
+    },
+    {
+      "id": "c4a1",
+      "name": "bingo",
+      "email": "bingo@gmail.com",
+      "password": "bingoooo",
+      "role": "admin"
+    },
+    {
+      "id": "f765",
+      "name": "bongo",
+      "email": "bongo@gmail.com",
+      "password": "bingoooo",
+      "role": "user"
+    },
+    {
+      "id": "3120",
+      "name": "sabu",
+      "email": "sabu@gmail.com",
+      "password": "sabuttan12",
+      "role": "user"
+    },
+    {
+      "id": "aa04",
+      "name": "sabu",
+      "email": "sabu@gmail.com",
+      "password": "sabuttan123",
+      "role": "user"
+    },
+    {
+      "id": "1e3e",
+      "name": "brucely",
+      "email": "brucely@gmail.com",
+      "password": "brucelyyy",
+      "role": "user"
+    },
+    {
+      "id": "b1f9",
+      "name": "sabu ",
+      "email": "sabu@gmail.com",
+      "password": "sabuttan1234",
+      "role": "user"
+    }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "title": "Angular Basics",
+      "type": "Webinar",
+      "dueDate": "2025-08-01"
+    },
+    {
+      "id": "2",
+      "title": "Career Meetup",
+      "type": "Meetup",
+      "dueDate": "2025-08-03"
+    },
+    {
+      "id": "3",
+      "title": "UI/UX Workshop",
+      "type": "Workshop",
+      "dueDate": "2025-08-05"
+    },
+    {
+      "id": "4",
+      "title": "Advanced Angular",
+      "type": "Webinar",
+      "dueDate": "2025-08-07"
+    },
+    {
+      "id": "5",
+      "title": "Design Thinking",
+      "type": "Workshop",
+      "dueDate": "2025-08-10"
+    },
+    {
+      "id": "6",
+      "title": "D3.js Mastery",
+      "type": "Webinar",
+      "dueDate": "2025-08-15"
+    },
+    {
+      "id": "7",
+      "title": "Angular Basics",
+      "type": "Interview",
+      "dueDate": "2025-08-01"
+    },
+    {
+      "id": "8",
+      "title": "Docker",
+      "type": "Webinar",
+      "dueDate": "2025-07-31"
+    }
+  ],
+  "userEvents": [
+    {
+      "id": "1",
+      "userId": "a252",
+      "eventId": 1,
+      "status": "assigned"
+    },
+    {
+      "id": "2",
+      "userId": "a252",
+      "eventId": 3,
+      "status": "registered"
+    },
+    {
+      "id": "3",
+      "userId": "a252",
+      "eventId": 4,
+      "status": "pending"
+    },
+    {
+      "id": "4",
+      "userId": "8313",
+      "eventId": 2,
+      "status": "assigned"
+    },
+    {
+      "id": "16",
+      "userId": "8313",
+      "eventId": 7,
+      "status": "pending"
+    },
+    {
+      "id": "5",
+      "userId": "8313",
+      "eventId": 5,
+      "status": "pending"
+    },
+    {
+      "id": "6",
+      "userId": "8313",
+      "eventId": 1,
+      "status": "registered"
+    },
+    {
+      "id": "7",
+      "userId": "2d05",
+      "eventId": 3,
+      "status": "assigned"
+    },
+    {
+      "id": "8",
+      "userId": "2d05",
+      "eventId": 4,
+      "status": "pending"
+    },
+    {
+      "id": "9",
+      "userId": "3120",
+      "eventId": 2,
+      "status": "registered"
+    },
+    {
+      "id": "10",
+      "userId": "3120",
+      "eventId": 5,
+      "status": "assigned"
+    },
+    {
+      "id": "11",
+      "userId": "aa04",
+      "eventId": 3,
+      "status": "pending"
+    },
+    {
+      "id": "12",
+      "userId": "1e3e",
+      "eventId": 4,
+      "status": "assigned"
+    },
+    {
+      "id": "13",
+      "userId": "1e3e",
+      "eventId": 5,
+      "status": "registered"
+    },
+    {
+      "id": "14",
+      "userId": "b1f9",
+      "eventId": 1,
+      "status": "assigned"
+    },
+    {
+      "id": "15",
+      "userId": "b1f9",
+      "eventId": 2,
+      "status": "pending"
+    },
+    {
+      "id": "17",
+      "userId": "8313",
+      "eventId": 2,
+      "status": "pending"
+    },
+    {
+      "id": "18",
+      "userId": "306a",
+      "eventId": 3,
+      "status": "assigned"
+    },
+    {
+      "id": "b017",
+      "userId": "a252",
+      "eventId": 6,
+      "status": "registered"
+    },
+    {
+      "id": "5f95",
+      "userId": "a252",
+      "eventId": 1,
+      "status": "registered"
+    },
+    {
+      "id": "9a5c",
+      "userId": "a252",
+      "eventId": 7,
+      "status": "registered"
+    },
+    {
+      "id": "8689",
+      "userId": "a252",
+      "eventId": 1,
+      "status": "registered"
+    },
+    {
+      "id": "8559",
+      "userId": "a252",
+      "eventId": 1,
+      "status": "registered"
+    },
+    {
+      "id": "8753",
+      "userId": "f765",
+      "eventId": 1,
+      "status": "registered"
+    },
+    {
+      "id": "e5be",
+      "userId": "f765",
+      "eventId": 4,
+      "status": "registered"
+    },
+    {
+      "id": "8ee9",
+      "userId": "f765",
+      "eventId": 5,
+      "status": "registered"
+    },
+    {
+      "id": "a15a",
+      "userId": "f765",
+      "eventId": 2,
+      "status": "registered"
+    },
+    {
+      "id": "3c5e",
+      "userId": "3120",
+      "eventId": 1,
+      "status": "registered"
+    },
+    {
+      "id": "bb3e",
+      "userId": "3120",
+      "eventId": 7,
+      "status": "registered"
+    },
+    {
+      "id": "07f7",
+      "userId": "b1f9",
+      "eventId": 3,
+      "status": "registered"
+    },
+    {
+      "id": "a9bc",
+      "userId": "b1f9",
+      "eventId": 5,
+      "status": "registered"
+    },
+    {
+      "id": "f23d",
+      "userId": "b1f9",
+      "eventId": 4,
+      "status": "registered"
+    },
+    {
+      "id": "4bee",
+      "userId": "a252",
+      "eventId": 5,
+      "status": "registered"
+    },
+    {
+      "id": "3a10",
+      "userId": "1e3e",
+      "eventId": 1,
+      "status": "registered"
+    },
+    {
+      "id": "df0d",
+      "userId": "1e3e",
+      "eventId": 6,
+      "status": "registered"
+    },
+    {
+      "id": "200b",
+      "userId": "1e3e",
+      "eventId": 7,
+      "status": "registered"
+    },
+    {
+      "id": "186a",
+      "userId": "a252",
+      "eventId": 2,
+      "status": "registered"
+    },
+    {
+      "id": "854d",
+      "userId": "a252",
+      "eventId": 8,
+      "status": "registered"
+    },
+    {
+      "id": "1f3f",
+      "userId": "3120",
+      "eventId": 10,
+      "status": "registered"
+    },
+    {
+      "id": "bf50",
+      "userId": "3120",
+      "eventId": 11,
+      "status": "registered"
+    },
+    {
+      "id": "ea19",
+      "userId": "6e7d",
+      "eventId": 8,
+      "status": "registered"
+    },
+    {
+      "id": "124c",
+      "userId": "3120",
+      "eventId": 3,
+      "status": "registered"
+    },
+    {
+      "id": "4136",
+      "userId": "3120",
+      "eventId": 4,
+      "status": "registered"
+    },
+    {
+      "id": "05f7",
+      "userId": "a252",
+      "eventId": 10,
+      "status": "registered"
+    }
+  ],
+  "attendedEvents": [
+    {
+      "id": "a2",
+      "userId": "a252",
+      "eventId": 3,
+      "eventName": "UI/UX Workshop",
+      "status": "completed"
+    },
+    {
+      "id": "a3",
+      "userId": "8313",
+      "eventId": 2,
+      "eventName": "Career Meetup",
+      "status": "attended"
+    },
+    {
+      "id": "a4",
+      "userId": "8313",
+      "eventId": 5,
+      "eventName": "Design Thinking",
+      "status": "completed"
+    },
+    {
+      "id": "a5",
+      "userId": "2d05",
+      "eventId": 3,
+      "eventName": "UI/UX Workshop",
+      "status": "attended"
+    },
+    {
+      "id": "a7",
+      "userId": "aa04",
+      "eventId": 3,
+      "eventName": "UI/UX Workshop",
+      "status": "completed"
+    },
+    {
+      "id": "a8",
+      "userId": "1e3e",
+      "eventId": 5,
+      "eventName": "Design Thinking",
+      "status": "attended"
+    },
+    {
+      "id": "a9",
+      "userId": "b1f9",
+      "eventId": 1,
+      "eventName": "Angular Basics",
+      "status": "completed"
+    },
+    {
+      "id": "a10",
+      "userId": "306a",
+      "eventId": 3,
+      "eventName": "UI/UX Workshop",
+      "status": "attended"
+    },
+    {
+      "id": "f19c",
+      "userId": "a252",
+      "eventId": 5,
+      "eventName": "Design Thinking",
+      "status": "attended"
+    },
+    {
+      "id": "8ada",
+      "userId": "a252",
+      "eventId": 6,
+      "eventName": "D3.js Mastery",
+      "status": "attended"
+    },
+    {
+      "id": "f505",
+      "userId": "a252",
+      "eventId": 1,
+      "eventName": "Angular Basics",
+      "status": "completed"
+    },
+    {
+      "id": "dcd9",
+      "userId": "a252",
+      "eventId": 1,
+      "eventName": "Angular Basics",
+      "status": "completed"
+    },
+    {
+      "id": "4ec0",
+      "userId": "a252",
+      "eventId": 1,
+      "eventName": "Angular Basics",
+      "status": "completed"
+    },
+    {
+      "id": "d04b",
+      "userId": "a252",
+      "eventId": 1,
+      "eventName": "Angular Basics",
+      "status": "completed"
+    },
+    {
+      "id": "e581",
+      "userId": "a252",
+      "eventId": 1,
+      "eventName": "Angular Basics",
+      "status": "completed"
+    },
+    {
+      "id": "8608",
+      "userId": "a252",
+      "eventId": 1,
+      "eventName": "Angular Basics",
+      "status": "completed"
+    },
+    {
+      "id": "4562",
+      "userId": "a252",
+      "eventId": 1,
+      "eventName": "Angular Basics",
+      "status": "completed"
+    },
+    {
+      "id": "14c1",
+      "userId": "a252",
+      "eventId": 1,
+      "eventName": "Angular Basics",
+      "status": "completed"
+    },
+    {
+      "id": "4935",
+      "userId": "a252",
+      "eventId": 7,
+      "eventName": "Angular Basics",
+      "status": "completed"
+    },
+    {
+      "id": "ffa6",
+      "userId": "f765",
+      "eventId": 4,
+      "eventName": "Advanced Angular",
+      "status": "completed"
+    },
+    {
+      "id": "2706",
+      "userId": "f765",
+      "eventId": 4,
+      "eventName": "Advanced Angular",
+      "status": "completed"
+    },
+    {
+      "id": "ee98",
+      "userId": "f765",
+      "eventId": 4,
+      "eventName": "Advanced Angular",
+      "status": "completed"
+    },
+    {
+      "id": "6611",
+      "userId": "f765",
+      "eventId": 1,
+      "eventName": "Angular Basics",
+      "status": "completed"
+    },
+    {
+      "id": "a5d2",
+      "userId": "f765",
+      "eventId": 2,
+      "eventName": "Career Meetup",
+      "status": "attended"
+    },
+    {
+      "id": "4381",
+      "userId": "f765",
+      "eventId": 6,
+      "eventName": "D3.js Mastery",
+      "status": "attended"
+    },
+    {
+      "id": "0145",
+      "userId": "3120",
+      "eventId": 4,
+      "eventName": "Advanced Angular",
+      "status": "completed"
+    },
+    {
+      "id": "3323",
+      "userId": "3120",
+      "eventId": 7,
+      "eventName": "Angular Basics",
+      "status": "attended"
+    },
+    {
+      "id": "c4d9",
+      "userId": "b1f9",
+      "eventId": 5,
+      "eventName": "Design Thinking",
+      "status": "attended"
+    },
+    {
+      "id": "5a90",
+      "userId": "b1f9",
+      "eventId": 4,
+      "eventName": "Advanced Angular",
+      "status": "completed"
+    },
+    {
+      "id": "6755",
+      "userId": "1e3e",
+      "eventId": 3,
+      "eventName": "UI/UX Workshop",
+      "status": "completed"
+    },
+    {
+      "id": "d164",
+      "userId": "1e3e",
+      "eventId": 6,
+      "eventName": "D3.js Mastery",
+      "status": "attended"
+    },
+    {
+      "id": "6281",
+      "userId": "1e3e",
+      "eventId": 1,
+      "eventName": "Angular Basics",
+      "status": "completed"
+    },
+    {
+      "id": "f8fa",
+      "userId": "a252",
+      "eventId": 2,
+      "eventName": "Career Meetup",
+      "status": "completed"
+    },
+    {
+      "id": "7717",
+      "userId": "306a",
+      "eventId": 6,
+      "eventName": "D3.js Mastery",
+      "status": "completed"
+    },
+    {
+      "id": "e7ef",
+      "userId": "a252",
+      "eventId": 8,
+      "eventName": "Docker",
+      "status": "completed"
+    },
+    {
+      "id": "8184",
+      "userId": "3120",
+      "eventId": 1,
+      "eventName": "Angular Basics",
+      "status": "attended"
+    },
+    {
+      "id": "601e",
+      "userId": "3120",
+      "eventId": 2,
+      "eventName": "Career Meetup",
+      "status": "completed"
+    }
+  ]
+}

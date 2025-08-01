@@ -1,0 +1,21 @@
+<app-header></app-header>
+<div class="container">
+    <h1>Admin Dashboard</h1>
+    <div class="charts">
+        <div class="row">
+            <div class="col-4">
+                <div #chartWrapper>
+                <app-doughnut-chart></app-doughnut-chart>
+                </div>
+            </div>
+            <div class="col-8">
+                <app-bar-chart></app-bar-chart>
+            </div>
+            <button (click)="goToManageEvents()">manage events</button>
+        </div>
+    </div>
+    <div>
+        <app-admin-table></app-admin-table>
+    </div>
+</div>
+<app-footer></app-footer>

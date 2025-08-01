@@ -1,0 +1,92 @@
+.eventuate-footer {
+  background-color: #ced1d7; // deep blue-violet shade
+  color: #f0f0f5; // soft light text
+  padding: 2rem 1rem 1rem;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 150px;
+
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .footer-logo {
+    flex: 1 1 220px;
+    h2 {
+      font-size: 1.8rem;
+      color: #66c2a5 ; // soft yellow (to echo a chart color)
+    }
+    p {
+      font-size: 0.9rem;
+      margin-top: 0.5rem;
+      color: #fc8d62 ;
+    }
+  }
+
+  .footer-links,
+  .footer-contact,
+  .footer-socials {
+    flex: 1 1 160px;
+
+    h4 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+      color: #e78ac3; // soft purple accent
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+
+      li {
+        margin: 0.4rem 0;
+
+        a {
+          color: #66c2a5 ;
+          text-decoration: none;
+          font-size: 0.9rem;
+          transition: color 0.3s ease;
+
+          &:hover {
+            color: #f8d568; // yellow highlight on hover
+          }
+        }
+      }
+    }
+
+    p {
+      font-size: 0.9rem;
+      margin: 0.4rem 0;
+      color: #fc8d62;
+    }
+  }
+
+  .social-icons {
+    display: flex;
+    gap: 0.8rem;
+
+    a img {
+      width: 22px;
+      filter: brightness(0) invert(0.95) sepia(0.2);
+      transition: transform 0.3s ease;
+
+      &:hover {
+        transform: scale(1.2);
+        filter: brightness(1.2) sepia(0.5) hue-rotate(20deg);
+      }
+    }
+  }
+
+  .footer-bottom {
+    text-align: center;
+    padding-top: 1rem;
+    font-size: 0.85rem;
+    color: #bcbacf;
+    border-top: 1px solid #4b3a74;
+    margin-top: 2rem;
+  }
+}

@@ -1,0 +1,12 @@
+<h2>All User Event Statistics</h2>
+<div class="chart-container" #doughnutChart></div>
+<!-- <div class="legend" #legendContainer></div> -->
+<div class="legend">
+  @for (item of data; track item.label;let i = $index) {
+    <div class="legend-item">
+      <div class="legend-color" [style.background-color]="colors[i]"></div>
+      <span>{{ item.label }}</span>
+    </div>
+  }
+</div>
+

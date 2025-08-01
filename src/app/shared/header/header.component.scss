@@ -1,0 +1,28 @@
+.container{
+    margin-top: 10px;
+}
+img{
+    height: 70px;
+    width: 350px;
+}
+.eventease-logo {
+  font-family: 'Segoe UI', 'Poppins', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 1rem 0;
+  letter-spacing: -1px;
+  display: flex;
+  align-items: center;
+}
+
+.eventease-logo .event {
+  color: #0b1f3a; /* Dark navy blue */
+}
+
+.eventease-logo .ease {
+  background: linear-gradient(90deg, #5f29ff, #9151ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
